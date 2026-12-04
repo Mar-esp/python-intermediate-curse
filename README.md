@@ -1,0 +1,1 @@
+In this python intermidiate curse we are learning how to properly code with python, use git, use UV,  mastering function and class creation
